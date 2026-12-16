@@ -5,8 +5,7 @@ on:
     branches: [main]
 
 jobs:
-  build:
-    name: hello
+  hello:
     runs-on: ubuntu-latest
 
     steps:
