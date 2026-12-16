@@ -1,0 +1,27 @@
+name: build
+
+on:
+    push:
+        branches: [main]
+
+jobs:
+    builder:
+        runs-on: ubuntu-latest
+        
+        steps:
+            - uses: actions/checkout@v4
+            
+            - name: check gcc version
+                run: gcc --version
+
+            - name: Path
+                run: pwd
+
+            - name: list all file with hidden
+                run: ls -al
+
+            - name: Compiling
+                run: gcc src/main.c -o program
+
+            - name: Running
+                run: ./program
