@@ -1,4 +1,4 @@
-name: hello
+name: Hello ZeroOps
 
 on:
   push: 
@@ -6,6 +6,7 @@ on:
 
 jobs:
   build:
+    name: hello
     runs-on: ubuntu-latest
 
     steps:
