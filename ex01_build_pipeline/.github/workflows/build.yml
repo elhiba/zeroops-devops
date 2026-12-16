@@ -12,16 +12,16 @@ jobs:
             - uses: actions/checkout@v4
             
             - name: check gcc version
-                run: gcc --version
+              run: gcc --version
 
             - name: Path
-                run: pwd
+              run: pwd
 
             - name: list all file with hidden
-                run: ls -al
+              run: ls -al
 
             - name: Compiling
-                run: gcc src/main.c -o program
+              run: gcc src/main.c -o program
 
             - name: Running
-                run: ./program
+              run: ./program
